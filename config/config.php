@@ -10,7 +10,7 @@ define('APP_NAME', 'Inventory Management System');
 
 // Alamat dasar aplikasi di XAMPP.
 // Jika nama folder proyek berbeda, sesuaikan bagian ini.
-define('BASE_URL', 'http://localhost/inventory-management-system/public');
+define('BASE_URL', 'http://localhost:8080/inventory-management-system/public');
 
 // Zona waktu: WIB (Surakarta)
 date_default_timezone_set('Asia/Jakarta');
