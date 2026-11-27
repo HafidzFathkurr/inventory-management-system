@@ -6,8 +6,10 @@
  * Di tahap berikutnya data ini diganti dari database.
  */
 
-require_once __DIR__ . '/../config/config.php';
-require_once __DIR__ . '/../helpers/functions.php';
+require_once __DIR__ . '/../config/bootstrap.php';
+
+// Wajib login: jika belum, otomatis dialihkan ke halaman login
+requireLogin();
 
 // Pengaturan halaman (dibaca oleh header, navbar, dan sidebar)
 $pageTitle  = 'Dashboard';
