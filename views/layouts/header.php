@@ -36,3 +36,14 @@
         <?php require __DIR__ . '/navbar.php'; ?>
 
         <main class="p-3 p-md-4">
+
+            <?php
+            // Tampilkan flash message (jika ada) dari aksi sebelumnya
+            $flash = getFlash();
+            if ($flash !== null):
+            ?>
+                <div class="alert alert-<?= e($flash['type']) ?> alert-dismissible fade show" role="alert">
+                    <?= e($flash['message']) ?>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+                </div>
+            <?php endif; ?>

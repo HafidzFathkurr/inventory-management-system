@@ -12,6 +12,7 @@ require_once __DIR__ . '/database.php';
 require_once __DIR__ . '/../helpers/functions.php';
 require_once __DIR__ . '/../helpers/csrf.php';
 require_once __DIR__ . '/../helpers/auth.php';
+require_once __DIR__ . '/../helpers/pagination.php';
 
 // Mulai session untuk semua halaman
 startSecureSession();
