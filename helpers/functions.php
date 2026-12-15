@@ -55,3 +55,32 @@ function getFlash(): ?array
     unset($_SESSION['flash']);
     return $flash;
 }
+
+/**
+ * Mengubah angka menjadi format rupiah, contoh: 15000 -> "Rp 15.000".
+ * Angka desimal hanya ditampilkan jika memang ada (misal Rp 1.500,50).
+ */
+function formatRupiah($amount): string
+{
+    $amount   = (float) $amount;
+    $decimals = ($amount == floor($amount)) ? 0 : 2;
+    return 'Rp ' . number_format($amount, $decimals, ',', '.');
+}
+
+/**
+ * Menentukan status stok barang.
+ * Mengembalikan label dan warna badge Bootstrap.
+ *   stok 0                  -> Habis   (merah)
+ *   stok <= stok minimum    -> Menipis (kuning)
+ *   selain itu              -> Aman    (hijau)
+ */
+function stockStatus(int $stock, int $minStock): array
+{
+    if ($stock === 0) {
+        return ['label' => 'Habis', 'class' => 'danger'];
+    }
+    if ($stock <= $minStock) {
+        return ['label' => 'Menipis', 'class' => 'warning'];
+    }
+    return ['label' => 'Aman', 'class' => 'success'];
+}
