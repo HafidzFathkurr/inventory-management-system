@@ -27,7 +27,7 @@ $activeMenu = $activeMenu ?? '';
         <li><a class="nav-link <?= isActiveMenu('categories', $activeMenu) ?>" href="<?= BASE_URL ?>/categories.php"><i class="bi bi-tags"></i> Kategori</a></li>
         <li><a class="nav-link <?= isActiveMenu('suppliers', $activeMenu) ?>" href="<?= BASE_URL ?>/suppliers.php"><i class="bi bi-truck"></i> Supplier</a></li>
         <li class="sidebar-label">Transaksi</li>
-        <li><a class="nav-link <?= isActiveMenu('stock_in', $activeMenu) ?>" href="#"><i class="bi bi-box-arrow-in-down"></i> Barang Masuk</a></li>
+        <li><a class="nav-link <?= isActiveMenu('stock_in', $activeMenu) ?>" href="<?= BASE_URL ?>/stock-in.php"><i class="bi bi-box-arrow-in-down"></i> Barang Masuk</a></li>
         <li><a class="nav-link <?= isActiveMenu('stock_out', $activeMenu) ?>" href="#"><i class="bi bi-box-arrow-up"></i> Barang Keluar</a></li>
         <li><a class="nav-link <?= isActiveMenu('history', $activeMenu) ?>" href="#"><i class="bi bi-clock-history"></i> Riwayat Transaksi</a></li>
 
